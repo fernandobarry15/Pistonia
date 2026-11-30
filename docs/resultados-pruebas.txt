@@ -1,0 +1,244 @@
+
+> pistonia-tps@3.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: DA-08: cargo, aviso detallado y espera antes de la respuesta
+ok 1 - DA-08: cargo, aviso detallado y espera antes de la respuesta
+  ---
+  duration_ms: 23.403977
+  type: 'test'
+  ...
+# Subtest: DA-08: rechazo cancela orden y reserva, avisa a los tres perfiles y libera mecánico
+ok 2 - DA-08: rechazo cancela orden y reserva, avisa a los tres perfiles y libera mecánico
+  ---
+  duration_ms: 2.464782
+  type: 'test'
+  ...
+# Subtest: DA-08: tras rechazo se puede reasignar al mecánico, sin reactivar una orden ocupada
+ok 3 - DA-08: tras rechazo se puede reasignar al mecánico, sin reactivar una orden ocupada
+  ---
+  duration_ms: 3.151334
+  type: 'test'
+  ...
+# Subtest: DA-08: revisión explícita conserva decisión, pago y exige nueva aprobación
+ok 4 - DA-08: revisión explícita conserva decisión, pago y exige nueva aprobación
+  ---
+  duration_ms: 2.767508
+  type: 'test'
+  ...
+# Subtest: DA-08: decisión aprobada habilita mantenimiento, avisa al administrador y no libera antes del trabajo
+ok 5 - DA-08: decisión aprobada habilita mantenimiento, avisa al administrador y no libera antes del trabajo
+  ---
+  duration_ms: 1.704572
+  type: 'test'
+  ...
+# Subtest: DA-08: migración de una orden rechazada antes de 3.1
+ok 6 - DA-08: migración de una orden rechazada antes de 3.1
+  ---
+  duration_ms: 2.064042
+  type: 'test'
+  ...
+# Subtest: CP-01: datos de vehículo y cliente, unicidad
+ok 7 - CP-01: datos de vehículo y cliente, unicidad
+  ---
+  duration_ms: 4.318183
+  type: 'test'
+  ...
+# Subtest: CP-02/03: solicitud, confirmación, cambio y cancelación notificados
+ok 8 - CP-02/03: solicitud, confirmación, cambio y cancelación notificados
+  ---
+  duration_ms: 1.569512
+  type: 'test'
+  ...
+# Subtest: CU-07 / CP-03: mecánico pide cambio antes del diagnóstico y cancelación libera
+ok 9 - CU-07 / CP-03: mecánico pide cambio antes del diagnóstico y cancelación libera
+  ---
+  duration_ms: 2.814517
+  type: 'test'
+  ...
+# Subtest: CP-04/20 local: no se asigna dos veces el mismo mecánico
+ok 10 - CP-04/20 local: no se asigna dos veces el mismo mecánico
+  ---
+  duration_ms: 0.60366
+  type: 'test'
+  ...
+# Subtest: CP-05: diagnóstico relacionado con reserva y mecánico
+ok 11 - CP-05: diagnóstico relacionado con reserva y mecánico
+  ---
+  duration_ms: 0.521298
+  type: 'test'
+  ...
+# Subtest: CP-06: reparación Bs 350; diagnóstico separado
+ok 12 - CP-06: reparación Bs 350; diagnóstico separado
+  ---
+  duration_ms: 17.83461
+  type: 'test'
+  ...
+# Subtest: CP-07: bloqueo y aprobación exclusiva del cliente
+ok 13 - CP-07: bloqueo y aprobación exclusiva del cliente
+  ---
+  duration_ms: 1.816757
+  type: 'test'
+  ...
+# Subtest: CP-08/09: mantenimiento autorizado y cálculo con precio congelado
+ok 14 - CP-08/09: mantenimiento autorizado y cálculo con precio congelado
+  ---
+  duration_ms: 1.43881
+  type: 'test'
+  ...
+# Subtest: CP-10/19: cierre atómico, kilometraje creciente y un solo historial
+ok 15 - CP-10/19: cierre atómico, kilometraje creciente y un solo historial
+  ---
+  duration_ms: 5.885794
+  type: 'test'
+  ...
+# Subtest: CP-11: búsqueda placa o CI, respetando vehículos visibles
+ok 16 - CP-11: búsqueda placa o CI, respetando vehículos visibles
+  ---
+  duration_ms: 1.971645
+  type: 'test'
+  ...
+# Subtest: CP-12: registro de proveedor, repuesto y edición de catálogo
+ok 17 - CP-12: registro de proveedor, repuesto y edición de catálogo
+  ---
+  duration_ms: 0.772158
+  type: 'test'
+  ...
+# Subtest: CP-13: reporte diario y por período
+ok 18 - CP-13: reporte diario y por período
+  ---
+  duration_ms: 0.30545
+  type: 'test'
+  ...
+# Subtest: CP-14: tiempo de procesamiento del modelo, no tiempo de operación humana
+ok 19 - CP-14: tiempo de procesamiento del modelo, no tiempo de operación humana
+  ---
+  duration_ms: 1.279516
+  type: 'test'
+  ...
+# Subtest: CP-15: restricciones del modelo por perfil y propietario
+ok 20 - CP-15: restricciones del modelo por perfil y propietario
+  ---
+  duration_ms: 0.365709
+  type: 'test'
+  ...
+# Subtest: CP-16 local: respaldo diario, restauración y validación de integridad
+ok 21 - CP-16 local: respaldo diario, restauración y validación de integridad
+  ---
+  duration_ms: 0.961096
+  type: 'test'
+  ...
+# Subtest: CP-18: auditoría de actor, fecha y registro afectado
+ok 22 - CP-18: auditoría de actor, fecha y registro afectado
+  ---
+  duration_ms: 0.387812
+  type: 'test'
+  ...
+# Subtest: Cliente, duplicidad, vehículo y kilometraje
+ok 23 - Cliente, duplicidad, vehículo y kilometraje
+  ---
+  duration_ms: 4.795576
+  type: 'test'
+  ...
+# Subtest: Reserva, cambio, cancelación, horario inválido y asignación
+ok 24 - Reserva, cambio, cancelación, horario inválido y asignación
+  ---
+  duration_ms: 1.611875
+  type: 'test'
+  ...
+# Subtest: Diagnóstico incompleto bloquea presupuesto, rechazo permite revisión
+ok 25 - Diagnóstico incompleto bloquea presupuesto, rechazo permite revisión
+  ---
+  duration_ms: 14.958472
+  type: 'test'
+  ...
+# Subtest: Flujo integral: repuesto sin stock, proveedor, recepción, entrega, revisión, conformidad e historial
+ok 26 - Flujo integral: repuesto sin stock, proveedor, recepción, entrega, revisión, conformidad e historial
+  ---
+  duration_ms: 5.127395
+  type: 'test'
+  ...
+# Subtest: Permisos y consulta de precio previa al presupuesto
+ok 27 - Permisos y consulta de precio previa al presupuesto
+  ---
+  duration_ms: 0.553365
+  type: 'test'
+  ...
+# Subtest: Datos de ejemplo: historial de tres servicios con kilometraje independiente
+ok 28 - Datos de ejemplo: historial de tres servicios con kilometraje independiente
+  ---
+  duration_ms: 0.958712
+  type: 'test'
+  ...
+# Subtest: El mecánico solo puede actualizar kilometraje de un vehículo asignado
+ok 29 - El mecánico solo puede actualizar kilometraje de un vehículo asignado
+  ---
+  duration_ms: 0.526376
+  type: 'test'
+  ...
+# Subtest: Registro conjunto: propietario y vehículo, asociación múltiple y guardado atómico
+ok 30 - Registro conjunto: propietario y vehículo, asociación múltiple y guardado atómico
+  ---
+  duration_ms: 0.83473
+  type: 'test'
+  ...
+# Subtest: Registro de cuenta, acceso por correo y validaciones
+ok 31 - Registro de cuenta, acceso por correo y validaciones
+  ---
+  duration_ms: 182.004704
+  type: 'test'
+  ...
+# Subtest: Cliente añade varios vehículos propios y no puede vincular autos a otros clientes
+ok 32 - Cliente añade varios vehículos propios y no puede vincular autos a otros clientes
+  ---
+  duration_ms: 45.156229
+  type: 'test'
+  ...
+# Subtest: Administrador crea cliente, cuenta y primer auto en una sola operación
+ok 33 - Administrador crea cliente, cuenta y primer auto en una sola operación
+  ---
+  duration_ms: 97.418739
+  type: 'test'
+  ...
+# Subtest: Administrador activa una cuenta de cliente existente sin duplicar su ficha o vehículos
+ok 34 - Administrador activa una cuenta de cliente existente sin duplicar su ficha o vehículos
+  ---
+  duration_ms: 94.961619
+  type: 'test'
+  ...
+# Subtest: Presupuesto notifica exclusivamente al propietario y bloquea trabajo y compra hasta aprobación
+ok 35 - Presupuesto notifica exclusivamente al propietario y bloquea trabajo y compra hasta aprobación
+  ---
+  duration_ms: 2.532041
+  type: 'test'
+  ...
+# Subtest: Mecánico ocupado hasta trabajo completo; nueva asignación sin cerrar la anterior
+ok 36 - Mecánico ocupado hasta trabajo completo; nueva asignación sin cerrar la anterior
+  ---
+  duration_ms: 2.063921
+  type: 'test'
+  ...
+# Subtest: Diagnóstico independiente: tarifa fija por reserva, cobro único y rechazo
+ok 37 - Diagnóstico independiente: tarifa fija por reserva, cobro único y rechazo
+  ---
+  duration_ms: 1.860771
+  type: 'test'
+  ...
+# Subtest: Mano de obra: cotización, autorización, finalización y pago por el mecánico
+ok 38 - Mano de obra: cotización, autorización, finalización y pago por el mecánico
+  ---
+  duration_ms: 4.270583
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 520.482044
+
+Verificación adicional Chromium: con estado de prueba precargado y almacenamiento simulado, se ejecutaron desde la interfaz las dos decisiones del propietario. Se verificaron estado Cancelado/Autorizado, bloqueo/habilitación de repuestos y mantenimiento, cobro único de diagnóstico y disponibilidad del mecánico tras rechazo. Sin errores de JavaScript en los recorridos. No se verificó publicación ni almacenamiento en un origen HTTP real.

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8cf13">
+    <meta name="description" content="Pistonia: gestión integral de talleres mecánicos">
+    <title>Pistonia | Sistema de taller</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f9d20c'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='42' font-weight='bold' font-family='Arial' fill='%23212121'%3EP%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <section id="login" class="login-screen" hidden aria-labelledby="login-title">
+        <div class="login-intro">
+            <div class="brand login-brand"><span class="logo">P</span><span>Pistonia<small>GESTIÓN DE TALLER</small></span></div>
+            <div class="login-copy">
+                <p class="eyebrow">SISTEMA DE GESTIÓN AUTOMOTRIZ</p>
+                <h1>Tu taller.<br>En perfecto orden<span>.</span></h1>
+                <p>Desde la primera cita hasta la entrega del vehículo, todo conectado en una sola plataforma.</p>
+                <div class="login-tags"><span>Reservas</span><span>Mantenimiento</span><span>Inventario</span></div>
+            </div>
+            <p class="login-foot">PISTONIA &nbsp; / &nbsp; VERSIÓN 3.1</p>
+        </div>
+        <div class="login-content">
+            <p class="eyebrow">ACCESO AL SISTEMA</p>
+            <h2 id="login-title">Bienvenido a Pistonia</h2>
+            <p class="subtitle">Accede con tu cuenta de cliente o explora los perfiles de demostración.</p>
+            <div class="account-access">
+                <div><strong>Mi cuenta de cliente</strong><small>Registra tus autos, reserva citas y consulta tu historial.</small></div>
+                <button type="button" class="btn primary" id="create-account">Crear cuenta</button>
+                <button type="button" class="btn secondary" id="sign-in-account">Iniciar sesión</button>
+            </div>
+            <p class="demo-heading">EXPLORAR PERFILES DE DEMOSTRACIÓN</p>
+            <div id="login-roles" class="login-roles"></div>
+            <div class="field" id="login-account-wrap" hidden>
+                <label for="login-account">Cuenta de demostración</label>
+                <select id="login-account"></select>
+            </div>
+            <button id="login-enter" class="btn primary login-enter">Ingresar en modo demostración <span aria-hidden="true">→</span></button>
+            <p class="login-note">Prototipo académico · Cuentas locales y perfiles de demostración. Usa datos ficticios.</p>
+        </div>
+    </section>
+    <div class="shell" id="workspace-shell">
+        <aside id="sidebar">
+            <div class="brand"><span class="logo">P</span><div>Pistonia<small>GESTIÓN DE TALLER</small></div></div>
+            <div class="workspace"><span class="dot"></span> Taller mecánico <small>Centro de operaciones</small></div>
+            <div class="nav-label">MENÚ PRINCIPAL</div>
+            <nav id="nav" aria-label="Menú principal"></nav>
+            <div class="aside-footer">
+                <div class="sidebar-account"><span class="avatar" id="side-avatar">A</span><div><strong id="side-user">Administrador</strong><small id="side-role">Administrador</small></div></div>
+                <button id="logout" class="btn secondary">Cambiar de perfil / Salir</button>
+                <small class="version">Pistonia v3.1 · Modo local</small>
+            </div>
+        </aside>
+        <div class="body">
+            <header>
+                <div class="header-left">
+                    <button id="menu" class="icon-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+                    <span class="breadcrumb">Pistonia <span>/</span> <b id="crumb">Panel</b></span>
+                </div>
+                <div class="header-right">
+                    <button class="icon-btn" id="bell" aria-label="Ver notificaciones">♧<span id="badge"></span></button>
+                    <div class="rolebox">
+                        <span class="avatar" id="avatar">A</span>
+                        <div><label for="role">Rol actual</label><select id="role" aria-label="Cambiar perfil"></select></div>
+                        <select id="identity" aria-label="Seleccionar cuenta de demostración" hidden></select>
+                    </div>
+                </div>
+            </header>
+            <main id="main" tabindex="-1"></main>
+            <footer><strong>Pistonia TPS</strong><span>Gestión de taller · Versión 3.1</span></footer>
+        </div>
+    </div>
+    <dialog id="modal">
+        <form id="form">
+            <div class="modal-top">
+                <div><div class="eyebrow">PISTONIA / OPERACIÓN</div><h2 id="modal-title"></h2></div>
+                <button type="button" class="icon-btn" id="dismiss" aria-label="Cerrar formulario">×</button>
+            </div>
+            <div id="fields"></div>
+            <p id="form-error" role="alert" class="error"></p>
+            <div class="modal-actions">
+                <button type="button" class="btn secondary" id="cancel-modal">Cancelar</button>
+                <button class="btn primary" type="submit" id="submit">Guardar</button>
+            </div>
+        </form>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
